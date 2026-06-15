@@ -2,7 +2,7 @@
 info about me
 # Hi, I'm Ahmed 👋
 
-AI Engineer & Computer Science Student
+AI Engineer & Computer Engineering Student
 
 ## Skills
 - Python
